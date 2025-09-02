@@ -1,0 +1,21 @@
+/* Fullscreen setup */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: black;
+  overflow: hidden;
+  font-family: monospace;
+}
+canvas {
+  display: block;
+}
+h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #00ff00;
+  font-size: 4rem;
+  text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00;
+}
